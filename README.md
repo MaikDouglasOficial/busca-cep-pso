@@ -33,7 +33,15 @@ Também pode ser publicado na Vercel ou no Netlify, sem passo de build.
 
 ## 📋 Base de CEPs
 
-A lista de logradouros é a exportação dos Correios de 30/06/2025 (localidade 9902, Paraíso do Tocantins), publicada em [CEPS de Paraíso do Tocantins (Scribd)](https://pt.scribd.com/document/985048348/CEPS-de-Paraiso-Do-Tocantins). A planilha citada pelo [Surgiu](https://surgiu.com.br/2025/07/02/paraiso-do-tocantins-agora-conta-com-novos-ceps-mudanca-trara-mais-eficiencia-para-moradores-e-empresas/) é a mesma relação (979 logradouros).
+A lista sai da planilha **CEP PARAÍSO.xlsx** (aba `exportarLogradouro`), exportação DNE dos Correios de **30/06/2025, 17:28** (uf=TO, localidade 9902). O arquivo original está em `data/ceps-paraiso-fonte.xlsx`.
+
+[Planilha no Google Drive](https://docs.google.com/spreadsheets/d/1UVpOFsc-Ns6jukn1XIoHdxvY8JXAAqj3/htmlview)
+
+Para gerar `ceps_paraiso.js` de novo:
+
+```bash
+python3 scripts/gerar-ceps.py
+```
 
 ## 📄 Licença
 
