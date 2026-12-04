@@ -25,10 +25,15 @@ Sistema web de consulta de CEPs da cidade de Paraíso - TO.
 
 ## 🌐 Deploy
 
-Este projeto está pronto para deploy em plataformas como:
-- Vercel
-- Netlify
-- GitHub Pages
+Os arquivos são estáticos e os caminhos são relativos (`ceps_paraiso.js`). A mesma versão funciona na raiz da Vercel e em [https://maikdouglasoficial.github.io/busca-cep-pso/](https://maikdouglasoficial.github.io/busca-cep-pso/).
+
+Para o GitHub Pages, no repositório: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, branch **main**, pasta **/ (root)**. O arquivo `.nojekyll` impede o Jekyll de processar o site.
+
+Também pode ser publicado na Vercel ou no Netlify, sem passo de build.
+
+## 📋 Base de CEPs
+
+A lista de logradouros é a exportação dos Correios de 30/06/2025 (localidade 9902, Paraíso do Tocantins), publicada em [CEPS de Paraíso do Tocantins (Scribd)](https://pt.scribd.com/document/985048348/CEPS-de-Paraiso-Do-Tocantins). A planilha citada pelo [Surgiu](https://surgiu.com.br/2025/07/02/paraiso-do-tocantins-agora-conta-com-novos-ceps-mudanca-trara-mais-eficiencia-para-moradores-e-empresas/) é a mesma relação (979 logradouros).
 
 ## 📄 Licença
 
